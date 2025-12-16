@@ -1,0 +1,69 @@
+/* src/pages/kyc/KycDocumentTypeFormPage.css */
+.kyc-document-type-form-page-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.kyc-document-type-form .form-section {
+  border: 1px solid #e9ecef;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 6px;
+  background-color: #f8f9fa;
+}
+
+.kyc-document-type-form .form-section h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.25em;
+  color: #343a40;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.kyc-document-type-form .form-section div {
+  margin-bottom: 15px; /* Default spacing for form fields */
+}
+
+.kyc-document-type-form .form-text-muted {
+  display: block;
+  font-size: 0.85em;
+  color: #6c757d;
+  margin-top: 5px;
+}
+
+/* Special styling for checkbox groups (isActive, isRequired) */
+.kyc-document-type-form .checkbox-group > div {
+  margin-bottom: 10px; /* Less space between individual checkboxes */
+}
+
+/* Styles for the Applicable To Roles section */
+.kyc-document-type-form .form-field-roles > label {
+  /* Inherits default label styles, but can add specific here if needed */
+  margin-bottom: 10px; /* Add space below the main label for the group */
+}
+
+.kyc-document-type-form .roles-checkboxes {
+  display: flex; /* Arrange checkboxes in a row */
+  flex-wrap: wrap; /* Allow wrapping to the next line */
+  gap: 15px; /* Space between each checkbox item */
+  /* Remove default bottom margin from the container div */
+  margin-bottom: 0 !important;
+  padding-top: 5px; /* Space above the checkboxes */
+}
+
+.kyc-document-type-form .roles-checkboxes div {
+  margin-bottom: 0; /* Remove margin on the inner checkbox divs */
+  display: flex; /* Align checkbox and label */
+  align-items: center;
+}
+
+.kyc-document-type-form .roles-checkboxes input[type="checkbox"] {
+  margin-right: 5px; /* Space between checkbox and label */
+  width: auto; /* Don't force full width */
+}
+.kyc-document-type-form .roles-checkboxes label {
+  margin-bottom: 0; /* Remove margin on checkbox labels */
+}
+
+/* Global form-actions styles from App.css should apply here */

@@ -1,0 +1,38 @@
+/* src/pages/DriverFormPage.css */
+.driver-form-page-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.driver-form .form-section {
+  border: 1px solid #e9ecef;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 6px;
+  background-color: #f8f9fa;
+}
+
+.driver-form .form-section h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.25em;
+  color: #343a40;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.driver-form .form-section div {
+  margin-bottom: 15px;
+}
+.driver-form .form-section div:last-child:not(.form-actions) {
+  margin-bottom: 0;
+}
+
+.driver-form .form-text-muted {
+  display: block;
+  font-size: 0.85em;
+  color: #6c757d;
+  margin-top: 5px;
+}
+
+/* Global form-actions styles from App.css should apply here */

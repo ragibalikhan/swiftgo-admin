@@ -1,0 +1,29 @@
+/* src/pages/UsersPage.css */
+.users-page-content .global-error {
+  /* Styles for error messages displayed outside the modal */
+  margin-bottom: 15px;
+}
+
+.users-table .actions-cell button {
+  padding: 6px 10px;
+  font-size: 0.85em; /* Make buttons in table slightly smaller */
+}
+
+.users-table th.id-column {
+  width: 20%;
+  max-width: 150px;
+}
+.users-table th.username-column {
+  width: 40%;
+}
+.users-table th.role-column {
+  width: 20%;
+}
+.users-table th.actions-column {
+  width: 20%;
+  text-align: center;
+}
+
+.users-table td.actions-cell {
+  text-align: center;
+}

@@ -1,0 +1,42 @@
+/* src/pages/HomePage.css */
+.home-page-content {
+  text-align: center;
+}
+
+.home-intro {
+  font-size: 1.2em;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.home-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.feature-card {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 6px;
+  padding: 20px;
+  text-align: left;
+}
+
+.feature-card h3 {
+  margin-top: 0;
+  color: #007bff; /* Primary color for feature titles */
+  font-size: 1.3em;
+}
+
+.feature-card p {
+  font-size: 0.95em;
+  color: #6c757d;
+}
+
+.home-footer {
+  margin-top: 20px;
+  font-style: italic;
+  color: #6c757d;
+}

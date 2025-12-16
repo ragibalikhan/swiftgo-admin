@@ -1,0 +1,11 @@
+/* src/pages/VehicleFormPage.css */
+.vehicle-form-page-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.vehicle-form div {
+  margin-bottom: 18px;
+}
+
+/* .form-actions class is defined globally in App.css or can be redefined here if needed */

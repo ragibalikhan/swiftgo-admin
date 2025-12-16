@@ -1,0 +1,64 @@
+/* src/pages/KycPage.css - For the main KYC dashboard */
+.kyc-main-page-content .kyc-section {
+  /* Matches class used in KycPage.js */
+  background-color: #ffffff;
+  padding: 20px 25px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.07);
+  margin-bottom: 25px;
+}
+
+.kyc-main-page-content .kyc-section h2 {
+  font-size: 1.4em;
+  color: #343a40;
+  margin-top: 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e9ecef;
+  margin-bottom: 20px;
+}
+
+.kyc-main-page-content .view-user-docs-controls {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.kyc-main-page-content .view-user-docs-controls label {
+  margin-bottom: 0;
+  flex-shrink: 0;
+}
+.kyc-main-page-content .view-user-docs-controls input[type="text"] {
+  flex-grow: 1;
+  max-width: 300px;
+}
+
+.kyc-main-page-content .kyc-table {
+  margin-top: 15px;
+}
+.kyc-main-page-content .kyc-table th.doc-id-column {
+  width: 15%;
+}
+.kyc-main-page-content .kyc-table th.user-id-column {
+  width: 15%;
+}
+.kyc-main-page-content .kyc-table th.type-id-column {
+  width: 15%;
+}
+.kyc-main-page-content .kyc-table th.file-url-column {
+  width: 25%;
+}
+.kyc-main-page-content .kyc-table th.status-column {
+  width: 15%;
+}
+.kyc-main-page-content .kyc-table th.actions-column {
+  width: 15%;
+  text-align: center;
+}
+
+.kyc-main-page-content .kyc-table td.actions-cell {
+  text-align: center;
+}
+.kyc-main-page-content .kyc-table td.actions-cell .button-style {
+  padding: 6px 10px;
+  font-size: 0.85em;
+}

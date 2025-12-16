@@ -1,0 +1,116 @@
+/* src/components/Sidebar.css */
+.sidebar {
+  width: 240px; /* Sidebar width */
+  height: 100vh; /* Full height */
+  position: fixed; /* Stick to the left */
+  left: 0;
+  top: 0;
+  background-color: #2c3e50; /* Dark blue-gray */
+  color: #ecf0f1; /* Light gray text */
+  padding-top: 20px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+  overflow-y: auto; /* Allow scrolling if content exceeds height */
+}
+
+.sidebar-header {
+  padding: 0 20px 20px 20px;
+  text-align: center;
+  border-bottom: 1px solid #34495e; /* Slightly darker separator */
+}
+
+.sidebar-header h3 {
+  margin: 0;
+  color: #ecf0f1;
+  font-size: 1.5em;
+}
+
+.sidebar-nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 20px 0 0 0;
+}
+
+.sidebar-nav li {
+  margin: 0;
+}
+
+.sidebar-nav li a {
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;
+  color: #bdc3c7; /* Lighter gray for links */
+  font-size: 1.1em;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.sidebar-nav li a:hover {
+  background-color: #34495e; /* Darker on hover */
+  color: #ffffff; /* White text on hover */
+}
+
+.sidebar-nav li a.active {
+  background-color: #1abc9c; /* Teal for active link */
+  color: #ffffff;
+  font-weight: bold;
+  border-left: 4px solid #16a085; /* Darker teal accent */
+  padding-left: 16px; /* Adjust padding for border */
+}
+
+/* --- Add this CSS to src/components/Sidebar.css --- */
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Pushes the footer (with the logout button) to the very bottom */
+.sidebar-footer {
+  margin-top: auto;
+  padding: 20px;
+}
+
+.logout-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+.logout-button:hover {
+  background-color: #c9302c;
+}
+
+/* This styles the active link inside your <li> elements */
+.sidebar-nav li a.active {
+  background-color: #007bff;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.nav-section {
+  padding: 12px 20px 6px 20px;
+  font-size: 0.75em;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #7f8c8d;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.sos-link {
+  color: #e74c3c !important;
+  font-weight: 600;
+}
+
+.sos-link:hover {
+  background-color: #e74c3c !important;
+  color: white !important;
+}

@@ -1,0 +1,42 @@
+/* src/pages/kyc/KycDocumentTypesPage.css */
+/* Inherits general styles from App.css */
+
+.kyc-document-types-list-page-content .global-error {
+  margin-bottom: 15px;
+}
+
+.kyc-document-types-table th.id-column {
+  width: 10%;
+  max-width: 120px;
+}
+.kyc-document-types-table th.name-column {
+  width: 15%;
+}
+.kyc-document-types-table th.description-column {
+  width: 20%;
+}
+.kyc-document-types-table th.required-column,
+.kyc-document-types-table th.active-column {
+  width: 8%;
+  text-align: center;
+}
+.kyc-document-types-table th.applicable-column {
+  width: 15%;
+}
+.kyc-document-types-table th.actions-column {
+  width: 14%;
+  text-align: center;
+}
+
+.kyc-document-types-table td.actions-cell {
+  text-align: center;
+}
+.kyc-document-types-table td.actions-cell .button-style,
+.kyc-document-types-table td.actions-cell button {
+  padding: 5px 10px; /* Make buttons slightly smaller in tables */
+  font-size: 0.8em;
+}
+.kyc-document-types-table td.required-column,
+.kyc-document-types-table td.active-column {
+  text-align: center;
+}

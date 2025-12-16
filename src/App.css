@@ -1,0 +1,239 @@
+/* src/App.css - Global and Layout Styles */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex-grow: 1;
+  padding-left: 240px; /* Sidebar width */
+  overflow-x: hidden;
+}
+
+/* Common Page Structure */
+.page-container {
+  padding: 25px 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.page-header {
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.page-header h1 {
+  font-size: 2em;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.page-content-wrapper {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* General Table Styles */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  border-radius: 6px;
+  overflow: hidden; /* For border-radius clipping */
+  background-color: #fff; /* Ensure table bg is white */
+}
+
+th,
+td {
+  border-bottom: 1px solid #e0e0e0;
+  padding: 12px 15px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  background-color: #f8f9fa;
+  color: #495057;
+  font-weight: 600;
+  font-size: 0.9em; /* Slightly smaller th font */
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+tbody tr:hover {
+  background-color: #f1f3f5;
+} /* Hover for tbody rows only */
+
+/* General Button Styles */
+button,
+.button-style {
+  padding: 9px 16px; /* Adjusted padding */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9em; /* Adjusted font size */
+  font-weight: 500;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease,
+    transform 0.1s ease;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+  line-height: 1.5; /* Ensure text is centered vertically */
+}
+button:active,
+.button-style:active {
+  transform: translateY(1px); /* Slight press effect */
+}
+button + button,
+.button-style + .button-style,
+button + .button-style,
+.button-style + button {
+  margin-left: 8px;
+}
+button:disabled {
+  background-color: #e9ecef !important;
+  color: #6c757d !important;
+  cursor: not-allowed !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+/* Button Color Variants */
+.button-primary {
+  background-color: #007bff;
+  color: white;
+}
+.button-primary:hover {
+  background-color: #0069d9;
+}
+
+.button-danger {
+  background-color: #dc3545;
+  color: white;
+}
+.button-danger:hover {
+  background-color: #c82333;
+}
+
+.button-edit {
+  background-color: #ffc107;
+  color: #212529;
+}
+.button-edit:hover {
+  background-color: #e0a800;
+}
+
+.button-secondary {
+  background-color: #6c757d;
+  color: white;
+}
+.button-secondary:hover {
+  background-color: #5a6268;
+}
+
+.button-success {
+  background-color: #28a745;
+  color: white;
+}
+.button-success:hover {
+  background-color: #218838;
+}
+
+/* General Form Styles */
+form div:not(.modal-actions):not(.stop-entry) {
+  /* Avoid applying to action divs or specific nested divs */
+  margin-bottom: 15px;
+}
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #495057;
+  font-size: 0.9em;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="url"],
+input[type="datetime-local"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-size: 0.95em;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #80bdff;
+  outline: 0;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* Utility classes */
+.error-message {
+  color: #721c24;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  padding: 10px 15px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 0.9em;
+}
+.loading-message {
+  font-style: italic;
+  color: #6c757d;
+  padding: 10px 0;
+}
+.text-center {
+  text-align: center;
+}
+.margin-bottom-medium {
+  margin-bottom: 20px;
+}
+.margin-top-medium {
+  margin-top: 20px;
+}
+
+/* For modal content */
+.modal-actions {
+  margin-top: 25px;
+  text-align: right;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+.modal-actions button:first-child {
+  margin-right: 10px;
+} /* if cancel is first */
+
+.modal-content-scrollable {
+  max-height: 65vh;
+  overflow-y: auto;
+  padding-right: 10px;
+  margin-right: -10px; /* Offset padding for scrollbar visual */
+}

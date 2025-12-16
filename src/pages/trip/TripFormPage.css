@@ -1,0 +1,44 @@
+/* src/pages/TripFormPage.css */
+.trip-form-page-content {
+  max-width: 750px; /* Trips form might be a bit wider */
+  margin: 0 auto;
+}
+
+.trip-form div {
+  margin-bottom: 18px;
+}
+
+.trip-form-update-section {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px dashed #ced4da;
+}
+.trip-form-update-section h4 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #343a40;
+  font-size: 1.15em;
+}
+
+/* .form-actions class is global */
+
+.trip-form-page-content {
+  max-width: 750px; /* Trips form might be a bit wider */
+  margin: 0 auto;
+}
+
+.trip-form div {
+  margin-bottom: 18px;
+}
+
+.trip-form-update-section {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px dashed #ced4da;
+}
+.trip-form-update-section h4 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #343a40;
+  font-size: 1.15em;
+}

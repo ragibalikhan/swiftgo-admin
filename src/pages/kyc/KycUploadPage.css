@@ -1,0 +1,22 @@
+/* src/pages/KycUploadPage.css */
+.kyc-upload-page-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.kyc-upload-form div {
+  margin-bottom: 18px;
+}
+
+.success-message {
+  /* Similar to error-message but for success */
+  color: #155724;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  padding: 10px 15px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 0.9em;
+}
+
+/* .form-actions is global */

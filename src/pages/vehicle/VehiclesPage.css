@@ -1,0 +1,38 @@
+/* src/pages/VehiclesPage.css */
+.vehicles-page-content .global-error {
+  margin-bottom: 15px;
+}
+
+.vehicles-table th.id-column {
+  width: 20%;
+  max-width: 180px;
+}
+.vehicles-table th.make-model-column {
+  width: 20%;
+}
+.vehicles-table th.year-column {
+  width: 8%;
+  text-align: center;
+}
+.vehicles-table th.license-column {
+  width: 15%;
+}
+.vehicles-table th.seats-column {
+  width: 8%;
+  text-align: center;
+}
+.vehicles-table th.ownership-column {
+  width: 14%;
+}
+.vehicles-table th.actions-column {
+  width: 15%;
+  text-align: center;
+}
+
+.vehicles-table td.actions-cell {
+  text-align: center;
+}
+.vehicles-table td.actions-cell button {
+  padding: 6px 10px;
+  font-size: 0.85em;
+}

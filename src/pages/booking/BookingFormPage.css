@@ -1,0 +1,33 @@
+/* src/pages/BookingFormPage.css */
+.booking-form-page-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.booking-form div {
+  margin-bottom: 18px;
+}
+
+.form-field-readonly {
+  margin-bottom: 18px;
+}
+.form-field-readonly label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #495057;
+  font-size: 0.9em;
+}
+.form-field-readonly span {
+  display: block;
+  padding: 10px 12px;
+  background-color: #e9ecef; /* Light grey to indicate non-editable */
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 0.95em;
+  color: #495057;
+  min-height: 38px; /* Match input height */
+  box-sizing: border-box;
+}
+
+/* .form-actions class is global */

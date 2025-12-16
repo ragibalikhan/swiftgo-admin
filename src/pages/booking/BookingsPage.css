@@ -1,0 +1,124 @@
+/* src/pages/BookingsPage.css */
+.bookings-page-content .global-error {
+  margin-bottom: 15px;
+}
+
+.toggle-analytics-btn {
+  padding: 10px 20px;
+  background: #e3f2fd;
+  color: #1976d2;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.analytics-section {
+  margin-bottom: 24px;
+}
+
+.stats-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.stat-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 13px;
+  color: #666;
+  text-transform: uppercase;
+}
+
+.stat-card .stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+  color: #1a1a2e;
+}
+
+.stat-card.confirmed .stat-value { color: #00C49F; }
+.stat-card.pending .stat-value { color: #FFBB28; }
+
+.charts-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.chart-card {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.chart-card h3 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: #1a1a2e;
+}
+
+.filters-section {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filter-select, .filter-input {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+}
+
+.filter-input {
+  min-width: 180px;
+}
+
+.bookings-table th.id-column {
+  width: 12%;
+}
+.bookings-table th.trip-column {
+  width: 12%;
+}
+.bookings-table th.customer-column {
+  width: 12%;
+}
+.bookings-table th.seat-column {
+  width: 10%;
+  text-align: center;
+}
+.bookings-table th.price-column {
+  width: 10%;
+  text-align: right;
+}
+.bookings-table th.status-column {
+  width: 12%;
+}
+.bookings-table th.actions-column {
+  width: 12%;
+  text-align: center;
+}
+
+.bookings-table td.actions-cell {
+  text-align: center;
+}
+.bookings-table td.actions-cell button {
+  padding: 6px 10px;
+  font-size: 0.85em;
+}
+.bookings-table td.price-cell {
+  text-align: right;
+}

@@ -1,0 +1,93 @@
+/* src/pages/driver/DriverListPage.css */
+
+.driver-list-table th.status-column,
+.driver-list-table td.status-cell {
+  width: 15%;
+  text-align: center;
+}
+
+.driver-list-table th.actions-column,
+.driver-list-table td.actions-cell {
+  width: 20%;
+  text-align: center;
+}
+
+/* --- NEW & IMPROVED Status Badge Styles --- */
+.status-badge {
+  display: inline-block;
+  padding: 0.35em 0.9em;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  border-radius: 5px;
+  color: #fff;
+  background-color: #868e96; /* Default/grey */
+  min-width: 120px;
+  text-align: center;
+  border: 1px solid rgba(0,0,0,0.1);
+}
+
+.status-badge.pending-approval {
+  background-color: #ffc107; /* Amber */
+  color: #1f2937;
+}
+
+.status-badge.active {
+  background-color: #10b981; /* Emerald Green */
+}
+
+.status-badge.rejected {
+  background-color: #ef4444; /* Red */
+}
+
+.status-badge.suspended {
+  background-color: #f97316; /* Orange */
+}
+
+.status-badge.inactive {
+  background-color: #6b7280; /* Cool Grey */
+}
+
+.text-center {
+    text-align: center;
+}
+
+.filters-section {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filter-select, .filter-input {
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+}
+
+.filter-input.search-input {
+  min-width: 280px;
+}
+
+.button-danger {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85em;
+  margin-left: 8px;
+}
+
+.button-danger:hover {
+  background-color: #dc2626;
+}
+
+.button-danger:disabled {
+  background-color: #fca5a5;
+  cursor: not-allowed;
+}

@@ -1,0 +1,81 @@
+/* src/pages/driver/DriverDetailsPage.css */
+
+.driver-details-page {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.details-card, .documents-card, .actions-card, .rejection-form-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.details-card h3, .documents-card h3, .actions-card h3, .rejection-form-card h3 {
+    margin-top: 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.details-card h3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.details-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.details-grid p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* --- NEW SIMPLIFIED STYLES FOR DOCUMENT LIST --- */
+.document-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Spacing between each document item */
+}
+
+.document-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.95rem;
+}
+
+.not-uploaded {
+    color: #888;
+    font-style: italic;
+    font-weight: 500;
+}
+
+/* --- THIS IS THE NEW STYLE FOR THE 'UPLOADED' TEXT --- */
+.uploaded-status {
+    color: #28a745; /* Green color for success */
+    font-weight: bold;
+}
+
+/* Action card and rejection form styles */
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.rejection-form-card textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 1rem;
+    min-height: 100px;
+}
